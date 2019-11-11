@@ -1,7 +1,7 @@
 Name:           perl-Scalar-List-Utils
 Epoch:          3
 Version:        1.48
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        A selection of general-utility scalar and list subroutines
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -76,6 +76,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 3:1.48-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Jun 26 2017 Jan Pazdziora <jpazdziora@redhat.com> - 3:1.48-1
 - 1464620 - Rebase to upstream version 1.48.
 
